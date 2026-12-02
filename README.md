@@ -232,7 +232,7 @@ An unexecuted prompt must not be represented as evaluated. A proposed improvemen
 | `campaigns/` | Mission-specific campaign profiles and constraints. |
 | `evaluations/` | Campaign-level evaluation standards and templates. |
 | `prompt_archive/` | Exact prompt records, prompt evaluations, learning records, and prompt evolution history. |
-| `docs/research/` | Comparative research: [RACE, PALO and CNS governance and interoperability](docs/research/RACE_PALO_CNS_INTEROPERABILITY.md). |
+| `docs/research/` | Comparative research: [RACE, PALO and CNS governance and interoperability](docs/research/RACE_PALO_CNS_INTEROPERABILITY.md). Recovered field finding: [UTEP field notes](docs/research/UTEP_FIELD_NOTES.md), what a consumer preference field accepts. |
 
 The documents in these directories serve different purposes. A template describes the intended structure of an artifact; a schema describes required information; a protocol defines a governing procedure. Their presence does not, by itself, demonstrate automated enforcement.
 

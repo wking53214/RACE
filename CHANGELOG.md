@@ -5,6 +5,7 @@ All notable RACE changes are recorded here.
 ## [Unreleased]
 
 ### Added
+- UTEP field notes recovered from the Graveyard repository into `docs/research/UTEP_FIELD_NOTES.md`: a consumer preference field accepted plain behavioural text and rejected text that declared a governing system, whatever the length (observed 2026-08-04, one platform).
 - Formal expert governance documentation for the permanent UCO, Hacker, and MacG panel.
 - UCO-001 Universal Chief Officer identity, capability library, and operating doctrine v1.0.
 - Expert identity, capability, assembly, and mission snapshot documentation.
