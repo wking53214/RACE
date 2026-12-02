@@ -21,7 +21,7 @@ RACE is intended to work across different missions and repositories. Its governi
 - **Verified versus declared.** Everything here is declared documentation. No end-to-end campaign has been validated, per the status section.
 - **Fail behavior.** Not applicable: nothing here runs, so nothing fails open or closed. A misread protocol would fail only through the people following it.
 
-Not run: no tests exist. The `docs/` directory (including `docs/research`) is not in the repository map below.
+Not run: no tests exist.
 
 ## What RACE Does
 
@@ -225,13 +225,14 @@ An unexecuted prompt must not be represented as evaluated. A proposed improvemen
 | `RACE_CORE.md` | Governing requirements and operating principles. |
 | `ARCHITECTURE.md` | System structure and relationships among the phases and components. |
 | `CHANGELOG.md` | Project change history and current documentation status. |
-| `experts/` | Permanent expert governance, identity and capability records, operating doctrine, and mission snapshots. |
+| `experts/` | Permanent expert governance, identity and capability records, operating doctrine, and mission snapshots (template: [`experts/mission_snapshots/MISSION_SNAPSHOT_TEMPLATE.md`](experts/mission_snapshots/MISSION_SNAPSHOT_TEMPLATE.md)). |
 | `templates/` | Phase, evaluation, and repository-profile templates. |
 | `schemas/` | Required information and manifest structures for each phase. |
 | `protocols/` | Evidence, authorization, dependency, and handoff rules. |
 | `campaigns/` | Mission-specific campaign profiles and constraints. |
 | `evaluations/` | Campaign-level evaluation standards and templates. |
 | `prompt_archive/` | Exact prompt records, prompt evaluations, learning records, and prompt evolution history. |
+| `docs/research/` | Comparative research: [RACE, PALO and CNS governance and interoperability](docs/research/RACE_PALO_CNS_INTEROPERABILITY.md). |
 
 The documents in these directories serve different purposes. A template describes the intended structure of an artifact; a schema describes required information; a protocol defines a governing procedure. Their presence does not, by itself, demonstrate automated enforcement.
 
