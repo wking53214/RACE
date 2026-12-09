@@ -129,6 +129,8 @@ Human authorization remains controlling.
 - DEVELOPMENT_LOG.md — controlled expert development history.
 - ASSEMBLY_PROTOCOL.md — rules for assembling experts into RACE prompts.
 
-Individual expert definitions reside under permanent/ or specialists/.
+Individual expert definitions reside under permanent/ or specialists/. Only permanent/ exists today; no specialists/ folder has been created.
+
+Nothing in this repository enforces the rules above. They are written requirements that a human reviewer applies (see the root README).
 
 Mission snapshots preserve the exact expert definitions used in a campaign.
