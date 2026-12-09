@@ -86,6 +86,8 @@ Required activities:
 Primary output:
 Phase 2 Manifest and final evaluation.
 
+Phase numbering note (INSPECTED 2026-12-09): the archived HERALD prompts use the phase numbers differently from this section. In `prompt_archive/campaigns/HERALD/`, the Phase 1 prompt is research and solution design with no code changes allowed, and the Phase 2 prompt is the implementation, described there as the first phase authorized to modify production code. Here, Phase 1 is construction and Phase 2 is verification and closure. The same difference is noted in the root README, "Current Project Status".
+
 ## 4. Permanent Expert Panel
 
 Every phase retains three permanent expert seats:
