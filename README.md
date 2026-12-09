@@ -11,10 +11,12 @@ RACE is built around a simple principle:
 
 RACE is intended to work across different missions and repositories. Its governing requirements remain consistent while mission-specific context, specialist expertise, and technical requirements change.
 
+Contents: [Role](#role-within-tack), [What RACE does](#what-race-does), [Phases](#the-three-phase-operating-model), [Expert panel](#the-permanent-expert-panel), [Evidence](#evidence-traceability-and-evaluation), [Authority](#human-authority-and-authorization), [Prompt archive](#prompt-archive-and-learning), [Repository map](#repository-map), [Getting started](#getting-started), [Status](#current-project-status), [Check the recorded hashes](#check-the-recorded-hashes), [License](#license).
+
 ## Role Within ≡TACK
 
 - **What it is.** A documentation framework (Role, Action, Context, Expectation) for writing governed, phased AI work prompts. It contains no executable code and no tests.
-- **Authority matrix.** Policy definition, as text only: `RACE_CORE.md`, the four protocols and the evaluation standard state the rules a campaign is meant to follow. In part, and only as documents: evaluation (the rating dimensions, and four filled evaluation records that all say NOT EXECUTED), evidence generation (the prompt records and the UCO version manifest) and evidence verification (the SHA-256 values recorded for one archived prompt and for the three UCO files can be recomputed by hand; all four matched on 2026-11-18, VERIFIED). No enforcement, authorization, authentication, transport or observability, because nothing here runs. Authorization is a human decision recorded under `protocols/AUTHORIZATION_PROTOCOL.md`.
+- **Authority matrix.** Policy definition, as text only: `RACE_CORE.md`, the four protocols and the evaluation standard state the rules a campaign is meant to follow. In part, and only as documents: evaluation (the rating dimensions, and four filled evaluation records that all say NOT EXECUTED), evidence generation (the prompt records and the UCO version manifest) and evidence verification (the SHA-256 values recorded for the four archived prompts and for the three UCO files can be recomputed by hand; all seven matched on 2026-11-18, VERIFIED). No enforcement, authorization, authentication, transport or observability, because nothing here runs. Authorization is a human decision recorded under `protocols/AUTHORIZATION_PROTOCOL.md`.
 - **The name.** "RACE" is used for more than one thing in this library, and only the first is in this repository. (1) This framework: Role, Action, Context, Expectation, with three phases and three permanent seats. (2) The "STACK RACE Prompt Architecture", a ten-role research design for the Source-First Discovery Program. It is kept in the discovery-records repository, with a copy in the Books repository, whose app is titled "RACE Desk". (3) "Wild Race", a sample app name in test files that came with the tool that generated the Books app. Nothing in this repository defines or mentions the second or the third (INSPECTED 2026-11-18).
 - **Does not own.** Any repository's code or governance logic, or any automated check (see "Current Project Status" for what is not established).
 - **Depends on.** Nothing at runtime. **Depended on by.** UNKNOWN (other repositories may follow its phase model; not inspected here).
@@ -274,6 +276,20 @@ These are implementation and validation questions, not conclusions that can be d
 The HERALD campaign profile is the initial reference campaign for developing and examining the repeatable process. Its presence does not, by itself, establish successful end-to-end execution.
 
 Note added 2026-11-18 (INSPECTED): the archived HERALD prompts do not use the phase numbers the way this README and `campaigns/HERALD/CAMPAIGN_PROFILE.md` do. Under `prompt_archive/campaigns/HERALD/`, the Phase 1 prompt is research and solution design with no code changes allowed, and the Phase 2 prompt is the implementation, described there as the first phase allowed to change production code. In this README, Phase 1 is controlled construction and Phase 2 is verification and closure. No file in the repository records the difference. All four archived prompts are marked NOT EXECUTED.
+
+## Check the recorded hashes
+
+Who this is for: the person who writes, approves and reviews a mission's prompts (the "responsible human" above), and any AI session handed one of those prompts. It is documentation, so there is nothing to install.
+
+Worked example: the HERALD campaign. `prompt_archive/campaigns/HERALD/` holds four prompts, each with a `RECORD.md` and an `EVALUATION.md`, and each marked NOT EXECUTED. Status of the HERALD campaign itself is kept in the [HERALD](https://github.com/wking53214/HERALD) repository (not inspected here).
+
+Each `RECORD.md` records the SHA-256 of its `PROMPT.md`, and the UCO `VERSION_MANIFEST.md` records the SHA-256 of three files. From the repository root, this prints the seven values to compare with the records (all seven matched on 2026-12-09):
+
+```
+sha256sum prompt_archive/campaigns/HERALD/PHASE_*/HERALD-*/PROMPT.md experts/permanent/UCO/IDENTITY.md experts/permanent/UCO/CAPABILITY_LIBRARY.md experts/permanent/UCO/OPERATING_DOCTRINE.md
+```
+
+The first four lines go with `RECORD.md` in the same folder as each `PROMPT.md` (for three of them the record also keeps the hash from before a 2026-11-03 rename, which will not match the current file). The last three go with the table in `experts/permanent/UCO/VERSION_MANIFEST.md`.
 
 ## Governing Documents
 

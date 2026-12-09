@@ -14,6 +14,9 @@ All notable RACE changes are recorded here.
 - Expert configuration and capability traceability in prompt records.
 - HERALD campaign profile alignment with the current expert governance baseline.
 
+### Documentation
+- README: added a contents line, an audience statement, a worked example pointer and a command to recompute the recorded SHA-256 values; corrected the count of recorded prompt hashes to four; noted that `experts/README.md` refers to a `specialists/` folder that does not exist. ARCHITECTURE.md: added a note on how the archived HERALD prompts number the phases.
+
 ### Clarifications
 - UCO identity, capability library, and operating doctrine v1.0 are approved; UCO performance validation has NOT been performed.
 - Hacker and MacG remain mandatory permanent panel seats; their formal identity and capability libraries are NOT YET FORMALIZED.
