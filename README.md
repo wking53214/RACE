@@ -11,15 +11,17 @@ RACE is built around a simple principle:
 
 RACE is intended to work across different missions and repositories. Its governing requirements remain consistent while mission-specific context, specialist expertise, and technical requirements change.
 
-Contents: [Role](#role-within-tack), [What RACE does](#what-race-does), [Phases](#the-three-phase-operating-model), [Expert panel](#the-permanent-expert-panel), [Evidence](#evidence-traceability-and-evaluation), [Authority](#human-authority-and-authorization), [Prompt archive](#prompt-archive-and-learning), [Repository map](#repository-map), [Getting started](#getting-started), [Status](#current-project-status), [Check the recorded hashes](#check-the-recorded-hashes), [License](#license).
+Who this is for: the person who writes, approves and reviews a mission's prompts (the "responsible human" in [Human Authority and Authorization](#human-authority-and-authorization)), and any AI session handed one of those prompts. It is documentation, so there is nothing to install.
+
+Contents: [Role](#role-within-tack), [What RACE does](#what-race-does), [Phases](#the-three-phase-operating-model), [Expert panel](#the-permanent-expert-panel), [Expert governance](#expert-identity-and-capability-governance), [Evidence](#evidence-traceability-and-evaluation), [Authority](#human-authority-and-authorization), [Prompt archive](#prompt-archive-and-learning), [Repository map](#repository-map), [Getting started](#getting-started), [Status](#current-project-status), [Check the recorded hashes](#check-the-recorded-hashes), [Governing documents](#governing-documents), [Governing principle](#governing-principle), [License](#license).
 
 ## Role Within ≡TACK
 
 - **What it is.** A documentation framework (Role, Action, Context, Expectation) for writing governed, phased AI work prompts. It contains no executable code and no tests.
-- **Authority matrix.** Policy definition, as text only: `RACE_CORE.md`, the four protocols and the evaluation standard state the rules a campaign is meant to follow. In part, and only as documents: evaluation (the rating dimensions, and four filled evaluation records that all say NOT EXECUTED), evidence generation (the prompt records and the UCO version manifest) and evidence verification (the SHA-256 values recorded for the four archived prompts and for the three UCO files can be recomputed by hand; all seven matched on 2026-11-18, VERIFIED). No enforcement, authorization, authentication, transport or observability, because nothing here runs. Authorization is a human decision recorded under `protocols/AUTHORIZATION_PROTOCOL.md`.
-- **The name.** "RACE" is used for more than one thing in this library, and only the first is in this repository. (1) This framework: Role, Action, Context, Expectation, with three phases and three permanent seats. (2) The "STACK RACE Prompt Architecture", a ten-role research design for the Source-First Discovery Program. It is kept in the discovery-records repository, with a copy in the Books repository, whose app is titled "RACE Desk". (3) "Wild Race", a sample app name in test files that came with the tool that generated the Books app. Nothing in this repository defines or mentions the second or the third (INSPECTED 2026-11-18).
+- **Authority matrix.** Policy definition, as text only: `RACE_CORE.md`, the four protocols and the evaluation standard state the rules a campaign is meant to follow. In part, and only as documents: evaluation (the rating dimensions, and four filled evaluation records that all say NOT EXECUTED), evidence generation (the prompt records and the UCO version manifest) and evidence verification (the SHA-256 values recorded for the four archived prompts and for the three UCO files can be recomputed by hand; all seven matched on 2026-12-09, VERIFIED). No enforcement, authorization, authentication, transport or observability, because nothing here runs. Authorization is a human decision recorded under `protocols/AUTHORIZATION_PROTOCOL.md`.
+- **The name.** "RACE" is used for more than one thing in this library, and only the first is in this repository. (1) This framework: Role, Action, Context, Expectation, with three phases and three permanent seats. (2) The "STACK RACE Prompt Architecture", a ten-role research design for the Source-First Discovery Program. It is kept in the discovery-records repository, with a copy in the Books repository, whose app is titled "RACE Desk". (3) "Wild Race", a sample app name in test files that came with the tool that generated the Books app. Nothing in this repository defines or mentions the second or the third (INSPECTED 2026-11-18). (4) "RACE" as a label for prompts or runs in other repositories, for example "RACE 9.5 run" in SIGNET's README, "RACE 9.10" in HUMANITY's `docs/DECISIONS_v8.md`, ZTS's `docs/BASELINE_v1.md`, CNS's `docs/evidence/RACE_CNS_3.0.0_2026-11-11.md` and Enforcer's `docs/PROJECT_ONE_RING_RACE_PROMPT.md`. None of them links to this repository, and whether they follow this framework's phases is UNKNOWN (INSPECTED 2026-12-10).
 - **Does not own.** Any repository's code or governance logic, or any automated check (see "Current Project Status" for what is not established).
-- **Depends on.** Nothing at runtime. **Depended on by.** UNKNOWN (other repositories may follow its phase model; not inspected here).
+- **Depends on.** Nothing at runtime. **Depended on by.** No repository found that references this one by address or file path (searched the main branches of 55 other ≡TACK repositories in local clones, 2026-12-10). Several use the name "RACE" (see "The name"). Whether any follows its phase model is UNKNOWN.
 - **Verified versus declared.** Everything here is declared documentation. No end-to-end campaign has been validated, per the status section.
 - **Fail behavior.** Not applicable: nothing here runs, so nothing fails open or closed. A misread protocol would fail only through the people following it.
 
@@ -207,7 +209,7 @@ RACE should make authorization boundaries visible in its prompts, records, and h
 
 ## Prompt Archive and Learning
 
-RACE includes a prompt archive and learning structure intended to preserve the exact prompts it generates and the evidence of what happened when they are used.
+RACE includes a prompt archive and learning structure intended to preserve the exact prompts written under RACE and the evidence of what happened when they are used.
 
 The archive supports:
 
@@ -217,6 +219,8 @@ The archive supports:
 - Execution evaluations based on actual results.
 - A learning register for reusable findings.
 - A prompt evolution log for proposed and approved improvements.
+
+As of 2026-12-10 (INSPECTED at `6ac6d36`), the learning register (`prompt_archive/LEARNING_REGISTER.md`), the learnings folder (`prompt_archive/learnings/`, which holds only its `INDEX.md`) and the prompt evolution log (`prompt_archive/PROMPT_EVOLUTION_LOG.md`) have no entries.
 
 An unexecuted prompt must not be represented as evaluated. A proposed improvement must not be represented as validated. Historical prompt versions and records must not be silently overwritten.
 
@@ -232,7 +236,7 @@ An unexecuted prompt must not be represented as evaluated. A proposed improvemen
 | `schemas/` | Required information and manifest structures for each phase. |
 | `protocols/` | Evidence, authorization, dependency, and handoff rules. |
 | `campaigns/` | Mission-specific campaign profiles and constraints. |
-| `evaluations/` | Campaign-level evaluation standards and templates. |
+| `evaluations/` | Campaign-level evaluation standard. The evaluation templates are `templates/RACE_EVALUATION_TEMPLATE.md` and `prompt_archive/templates/PROMPT_EVALUATION_TEMPLATE.md`. |
 | `prompt_archive/` | Exact prompt records, prompt evaluations, learning records, and prompt evolution history. |
 | `docs/research/` | Comparative research: [RACE, PALO and CNS governance and interoperability](docs/research/RACE_PALO_CNS_INTEROPERABILITY.md). Recovered field finding: [UTEP field notes](docs/research/UTEP_FIELD_NOTES.md), what a consumer preference field accepts. |
 
@@ -275,11 +279,9 @@ These are implementation and validation questions, not conclusions that can be d
 
 The HERALD campaign profile is the initial reference campaign for developing and examining the repeatable process. Its presence does not, by itself, establish successful end-to-end execution.
 
-Note added 2026-11-18 (INSPECTED): the archived HERALD prompts do not use the phase numbers the way this README and `campaigns/HERALD/CAMPAIGN_PROFILE.md` do. Under `prompt_archive/campaigns/HERALD/`, the Phase 1 prompt is research and solution design with no code changes allowed, and the Phase 2 prompt is the implementation, described there as the first phase allowed to change production code. In this README, Phase 1 is controlled construction and Phase 2 is verification and closure. No file in the repository records the difference. All four archived prompts are marked NOT EXECUTED.
+Note added 2026-11-18 (INSPECTED): the archived HERALD prompts do not use the phase numbers the way this README and `campaigns/HERALD/CAMPAIGN_PROFILE.md` do. Under `prompt_archive/campaigns/HERALD/`, the Phase 1 prompt is research and solution design with no code changes allowed, and the Phase 2 prompt is the implementation, described there as the first phase allowed to change production code. In this README, Phase 1 is controlled construction and Phase 2 is verification and closure. `ARCHITECTURE.md` records the same difference (phase numbering note at the end of its Phase 2 section). All four archived prompts are marked NOT EXECUTED.
 
 ## Check the recorded hashes
-
-Who this is for: the person who writes, approves and reviews a mission's prompts (the "responsible human" above), and any AI session handed one of those prompts. It is documentation, so there is nothing to install.
 
 Worked example: the HERALD campaign. `prompt_archive/campaigns/HERALD/` holds four prompts, each with a `RECORD.md` and an `EVALUATION.md`, and each marked NOT EXECUTED. Status of the HERALD campaign itself is kept in the [HERALD](https://github.com/wking53214/HERALD) repository (not inspected here).
 
