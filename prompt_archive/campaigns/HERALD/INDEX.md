@@ -13,6 +13,7 @@ Each generated prompt version receives a unique directory containing:
 ## Prompt Identification
 
 HERALD-P0-001-v1
+HERALD-P0-002-v1
 HERALD-P1-001-v1
 HERALD-P2-001-v1
 
@@ -20,6 +21,6 @@ These prompts have been generated and are stored in their phase directories: HER
 
 ## Campaign Rule
 
-Do not create an execution evaluation until the corresponding prompt has actually been executed.
+Do not record execution results until the corresponding prompt has actually been executed. Each EVALUATION.md here records that its prompt is NOT EXECUTED and holds no execution results.
 
 Do not invent historical prompt versions or results.
