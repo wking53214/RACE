@@ -73,7 +73,7 @@ participates in one or more missions.
 
 ## 7. Current Registration Status
 
-The UCO identity is being constructed under this registry.
+The UCO identity (UCO-001 v1.0) is approved and registered, as listed in section 2.
 
 The Hacker and MacG retain their permanent panel seats. Their canonical
 identity definitions must be inspected and formalized separately before
